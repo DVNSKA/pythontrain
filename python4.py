@@ -1,0 +1,13 @@
+map1=map(lambda x:x*x,[1,2,3,4,5])
+print(map1)
+print(list(map1))
+fil1=filter(lambda x:x%2==0,[1,2,3,4,5])
+print(list(fil1))
+print(fil1)
+map2 = map(lambda x:x%2==0,[1,2,3,4,5])
+print(list(map2))
+x=int(input("enter a number:"))
+print(x)
+import datetime
+time= datetime.datetime.now()
+print(time)
